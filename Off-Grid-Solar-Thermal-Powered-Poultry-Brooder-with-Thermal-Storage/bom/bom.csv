@@ -1,0 +1,37 @@
+Group,Item,Specification,Qty,Unit,Unit US$,Value US$,Cash US$,Price basis,Note
+A. Collector,Evacuated tubes,"58 x 1800 mm water-in-glass, borosilicate",8,ea,10.10,80.80,80.80,Halsteds,
+A. Collector,Tube seals,58 mm silicone ring + dust cap,8,ea,0.60,4.80,4.80,est.,
+A. Collector,Header,"76 mm steel pipe 0.9 m, 8 sockets, welding",1,ea,12.00,12.00,12.00,est. (welder),
+A. Collector,Collector frame,"25 x 25 x 3 angle 10 m, bolts, red oxide",1,lot,10.00,10.00,10.00,est.,
+A. Collector,Solar-loop pump P2,"12 V brushless DC, hot-water rated",1,ea,10.00,10.00,10.00,est.,
+B. Store and firebox,Store shell,"2 mm mild steel, ID 367 x 1000, welded, 7 bosses",1,ea,40.00,40.00,40.00,est. (welder),
+B. Store and firebox,Store insulation,100 mm glass wool 2 m2 + foil wrap,1,lot,12.00,12.00,12.00,est.,
+B. Store and firebox,Firebox,"110 common bricks, 25 kg cement, sand",1,lot,18.00,18.00,18.00,est.,
+B. Store and firebox,Firebox steelwork,"firebars, door, damper from scrap flat bar",1,lot,6.00,6.00,6.00,est. (scrap),
+B. Store and firebox,Flue,100 mm steel flue 1.5 m + cap,1,lot,8.00,8.00,8.00,est.,
+B. Store and firebox,Firebox plug,mineral-wool offcut in a steel tray,1,ea,4.00,4.00,4.00,est.,
+B. Store and firebox,Beeswax (PCM),"filtered, local apiary",5.0,kg,4.50,22.50,22.50,est.,
+B. Store and firebox,PCM capsules,"PP-R 50 mm PN10, 5 x 0.9 m + end caps",1,lot,6.00,6.00,6.00,est.,
+B. Store and firebox,Pipework,"15 mm PP-R 16 m, fittings, 4 ball valves, 2 NRV, foam lagging",1,lot,18.00,18.00,18.00,est.,
+B. Store and firebox,Brooder-loop pump P1,"12 V brushless DC, hot-water rated",1,ea,10.00,10.00,10.00,est.,
+C. Air handling,Heater core,used car heater matrix ~200 x 160 x 40,1,ea,10.00,10.00,10.00,est. (scrapyard),salvaged (scrap price)
+C. Air handling,Fans,1 x 120 mm + 2 x 80 mm 12 V DC (from old PCs),1,lot,9.00,9.00,9.00,est.,salvaged (scrap price)
+C. Air handling,HRV core,4 mm Correx 900 x 600 + hot-melt glue,1,lot,4.00,4.00,4.00,est.,
+C. Air handling,"Ducts, grilles, filter","50 mm PVC pipe 2 m, mesh, G3 filter pad",1,lot,5.00,5.00,5.00,est.,
+D. Enclosure,PVC ceiling panels,"250 x 8 mm, 5950 mm lengths",13,length,4.50,58.50,58.50,est.,
+D. Enclosure,EPS board,"2400 x 1200 x 50, SD15",3,board,11.00,33.00,33.00,est.,
+D. Enclosure,SA pine,38 x 50 (41 m) + legs 50 x 76,43,m,0.45,19.35,19.35,est.,
+D. Enclosure,Plywood 6 mm,"1220 x 610 (partition, heater-core bay lining)",1,sheet,6.00,6.00,6.00,est.,
+D. Enclosure,Fixings and sealing,"hinges, hasps, screws, PU glue, silicone, gasket, PC window offcuts",1,lot,8.00,8.00,8.00,est.,
+E. Electrical,PV module,"150 W mono, 12 V class",1,ea,48.00,48.00,0.00,est.,on loan from department laboratory
+E. Electrical,Charge controller,20 A PWM with load output,1,ea,10.00,10.00,0.00,est.,on loan from department laboratory
+E. Electrical,Battery,12 V 40 Ah AGM deep-cycle,1,ea,62.00,62.00,0.00,est.,on loan from department laboratory
+E. Electrical,Controller,ESP32 DevKit + DS3231 RTC + INA219,1,lot,10.00,10.00,10.00,est.,
+E. Electrical,Sensors,"SHT31, 3 x DS18B20, MQ-137",1,lot,12.00,12.00,12.00,est.,
+E. Electrical,Switching,"4-ch MOSFET board (fans, pumps, LED)",1,lot,5.00,5.00,5.00,est.,
+E. Electrical,LED lamp,12 V 3 W warm white + holder,1,ea,3.00,3.00,3.00,est.,
+E. Electrical,Cables and protection,"2.5/1.0 mm2 cable, fuse block, DC breaker, IP54 box",1,lot,12.00,12.00,12.00,est.,
+F. Testing and reporting,Consumables and printing,"SD card, firewood for the trial, printing and binding",1,lot,14.00,14.00,14.00,est.,
+,Subtotal,,,,,590.95,470.95,,
+,Contingency 5 % of cash,,,,,,23.55,,
+,TOTAL,,,,,590.95,494.50,,cap 500

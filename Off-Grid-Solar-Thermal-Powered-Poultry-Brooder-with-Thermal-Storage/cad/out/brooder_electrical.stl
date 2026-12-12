@@ -1,0 +1,254 @@
+solid brooder
+ facet normal 0.0000 0.0000 -1.0000
+  outer loop
+   vertex 420.00 300.00 157.00
+   vertex 420.00 465.00 157.00
+   vertex 617.00 465.00 157.00
+  endloop
+ endfacet
+ facet normal 0.0000 0.0000 -1.0000
+  outer loop
+   vertex 420.00 300.00 157.00
+   vertex 617.00 465.00 157.00
+   vertex 617.00 300.00 157.00
+  endloop
+ endfacet
+ facet normal 0.0000 0.0000 1.0000
+  outer loop
+   vertex 420.00 300.00 327.00
+   vertex 617.00 300.00 327.00
+   vertex 617.00 465.00 327.00
+  endloop
+ endfacet
+ facet normal 0.0000 0.0000 1.0000
+  outer loop
+   vertex 420.00 300.00 327.00
+   vertex 617.00 465.00 327.00
+   vertex 420.00 465.00 327.00
+  endloop
+ endfacet
+ facet normal 0.0000 -1.0000 0.0000
+  outer loop
+   vertex 420.00 300.00 157.00
+   vertex 617.00 300.00 157.00
+   vertex 617.00 300.00 327.00
+  endloop
+ endfacet
+ facet normal 0.0000 -1.0000 0.0000
+  outer loop
+   vertex 420.00 300.00 157.00
+   vertex 617.00 300.00 327.00
+   vertex 420.00 300.00 327.00
+  endloop
+ endfacet
+ facet normal 0.0000 1.0000 0.0000
+  outer loop
+   vertex 617.00 465.00 157.00
+   vertex 420.00 465.00 157.00
+   vertex 420.00 465.00 327.00
+  endloop
+ endfacet
+ facet normal 0.0000 1.0000 -0.0000
+  outer loop
+   vertex 617.00 465.00 157.00
+   vertex 420.00 465.00 327.00
+   vertex 617.00 465.00 327.00
+  endloop
+ endfacet
+ facet normal 1.0000 0.0000 0.0000
+  outer loop
+   vertex 617.00 300.00 157.00
+   vertex 617.00 465.00 157.00
+   vertex 617.00 465.00 327.00
+  endloop
+ endfacet
+ facet normal 1.0000 0.0000 0.0000
+  outer loop
+   vertex 617.00 300.00 157.00
+   vertex 617.00 465.00 327.00
+   vertex 617.00 300.00 327.00
+  endloop
+ endfacet
+ facet normal -1.0000 0.0000 0.0000
+  outer loop
+   vertex 420.00 465.00 157.00
+   vertex 420.00 300.00 157.00
+   vertex 420.00 300.00 327.00
+  endloop
+ endfacet
+ facet normal -1.0000 0.0000 0.0000
+  outer loop
+   vertex 420.00 465.00 157.00
+   vertex 420.00 300.00 327.00
+   vertex 420.00 465.00 327.00
+  endloop
+ endfacet
+ facet normal 0.0000 0.0000 -1.0000
+  outer loop
+   vertex -440.00 466.00 730.00
+   vertex -440.00 666.00 730.00
+   vertex -360.00 666.00 730.00
+  endloop
+ endfacet
+ facet normal 0.0000 0.0000 -1.0000
+  outer loop
+   vertex -440.00 466.00 730.00
+   vertex -360.00 666.00 730.00
+   vertex -360.00 466.00 730.00
+  endloop
+ endfacet
+ facet normal 0.0000 0.0000 1.0000
+  outer loop
+   vertex -440.00 466.00 880.00
+   vertex -360.00 466.00 880.00
+   vertex -360.00 666.00 880.00
+  endloop
+ endfacet
+ facet normal 0.0000 0.0000 1.0000
+  outer loop
+   vertex -440.00 466.00 880.00
+   vertex -360.00 666.00 880.00
+   vertex -440.00 666.00 880.00
+  endloop
+ endfacet
+ facet normal 0.0000 -1.0000 0.0000
+  outer loop
+   vertex -440.00 466.00 730.00
+   vertex -360.00 466.00 730.00
+   vertex -360.00 466.00 880.00
+  endloop
+ endfacet
+ facet normal 0.0000 -1.0000 0.0000
+  outer loop
+   vertex -440.00 466.00 730.00
+   vertex -360.00 466.00 880.00
+   vertex -440.00 466.00 880.00
+  endloop
+ endfacet
+ facet normal 0.0000 1.0000 0.0000
+  outer loop
+   vertex -360.00 666.00 730.00
+   vertex -440.00 666.00 730.00
+   vertex -440.00 666.00 880.00
+  endloop
+ endfacet
+ facet normal 0.0000 1.0000 -0.0000
+  outer loop
+   vertex -360.00 666.00 730.00
+   vertex -440.00 666.00 880.00
+   vertex -360.00 666.00 880.00
+  endloop
+ endfacet
+ facet normal 1.0000 0.0000 0.0000
+  outer loop
+   vertex -360.00 466.00 730.00
+   vertex -360.00 666.00 730.00
+   vertex -360.00 666.00 880.00
+  endloop
+ endfacet
+ facet normal 1.0000 0.0000 0.0000
+  outer loop
+   vertex -360.00 466.00 730.00
+   vertex -360.00 666.00 880.00
+   vertex -360.00 466.00 880.00
+  endloop
+ endfacet
+ facet normal -1.0000 0.0000 0.0000
+  outer loop
+   vertex -440.00 666.00 730.00
+   vertex -440.00 466.00 730.00
+   vertex -440.00 466.00 880.00
+  endloop
+ endfacet
+ facet normal -1.0000 0.0000 0.0000
+  outer loop
+   vertex -440.00 666.00 730.00
+   vertex -440.00 466.00 880.00
+   vertex -440.00 666.00 880.00
+  endloop
+ endfacet
+ facet normal 0.0000 -0.5736 -0.8192
+  outer loop
+   vertex 1620.00 4880.83 400.00
+   vertex 3100.00 4880.83 400.00
+   vertex 3100.00 4332.00 784.30
+  endloop
+ endfacet
+ facet normal 0.0000 -0.5736 -0.8192
+  outer loop
+   vertex 1620.00 4880.83 400.00
+   vertex 3100.00 4332.00 784.30
+   vertex 1620.00 4332.00 784.30
+  endloop
+ endfacet
+ facet normal -0.0000 0.5736 0.8192
+  outer loop
+   vertex 1620.00 4352.08 812.97
+   vertex 3100.00 4352.08 812.97
+   vertex 3100.00 4900.91 428.67
+  endloop
+ endfacet
+ facet normal 0.0000 0.5736 0.8192
+  outer loop
+   vertex 1620.00 4352.08 812.97
+   vertex 3100.00 4900.91 428.67
+   vertex 1620.00 4900.91 428.67
+  endloop
+ endfacet
+ facet normal 0.0000 -0.8192 0.5736
+  outer loop
+   vertex 1620.00 4332.00 784.30
+   vertex 3100.00 4332.00 784.30
+   vertex 3100.00 4352.08 812.97
+  endloop
+ endfacet
+ facet normal 0.0000 -0.8192 0.5736
+  outer loop
+   vertex 1620.00 4332.00 784.30
+   vertex 3100.00 4352.08 812.97
+   vertex 1620.00 4352.08 812.97
+  endloop
+ endfacet
+ facet normal 1.0000 0.0000 0.0000
+  outer loop
+   vertex 3100.00 4332.00 784.30
+   vertex 3100.00 4880.83 400.00
+   vertex 3100.00 4900.91 428.67
+  endloop
+ endfacet
+ facet normal 1.0000 -0.0000 0.0000
+  outer loop
+   vertex 3100.00 4332.00 784.30
+   vertex 3100.00 4900.91 428.67
+   vertex 3100.00 4352.08 812.97
+  endloop
+ endfacet
+ facet normal 0.0000 0.8192 -0.5736
+  outer loop
+   vertex 3100.00 4880.83 400.00
+   vertex 1620.00 4880.83 400.00
+   vertex 1620.00 4900.91 428.67
+  endloop
+ endfacet
+ facet normal 0.0000 0.8192 -0.5736
+  outer loop
+   vertex 3100.00 4880.83 400.00
+   vertex 1620.00 4900.91 428.67
+   vertex 3100.00 4900.91 428.67
+  endloop
+ endfacet
+ facet normal -1.0000 0.0000 0.0000
+  outer loop
+   vertex 1620.00 4880.83 400.00
+   vertex 1620.00 4332.00 784.30
+   vertex 1620.00 4352.08 812.97
+  endloop
+ endfacet
+ facet normal -1.0000 0.0000 0.0000
+  outer loop
+   vertex 1620.00 4880.83 400.00
+   vertex 1620.00 4352.08 812.97
+   vertex 1620.00 4900.91 428.67
+  endloop
+ endfacet
+endsolid brooder
